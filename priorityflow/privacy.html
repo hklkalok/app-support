@@ -22,7 +22,7 @@
 
 <h2>離開你部手機嘅資料</h2>
 <ul>
-  <li><b>天氣（可選）：</b>開啟天氣卡時，app 會將你嘅大約位置（四捨五入至約 1 公里）傳送去 Open-Meteo (open-meteo.com) 攞天氣預報。唔會連同任何身份資料一齊傳送。你可以隨時喺設定關閉。</li>
+  <li><b>天氣（可選）：</b>開啟天氣卡並授權定位後，App 會將四捨五入至小數點後兩位嘅座標傳送到 Open-Meteo 查詢預報，亦會用 Apple 地理編碼服務查詢附近地名。舊版可能會用裝置提供嘅原始位置查地名。預報同地名會儲存喺本機，一般會喺一小時內重用當日預報。你可以關閉天氣卡，亦可以喺 iPhone 設定撤銷定位權限。</li>
   <li><b>Google 日曆（可選）：</b>如果你喺「日曆連接」用 Google 登入，app 會將你計劃好嘅時段（標題、時間）寫入你自己嘅 Google 日曆，並設定 Email／通知提醒，由 Google 寄出；亦會讀取你 Google 日曆嘅行程，用嚟避開排時間（只喺手機處理）。登入用 Google 自己嘅頁面，app 唔會見到你嘅密碼，只會喺 iPhone 鑰匙圈保存一個可以撤銷嘅存取權。你可以隨時喺 app 中斷連接，或者喺 Google 帳戶設定撤銷。Google 處理呢啲資料受 Google 私隱政策約束。app 只會改動自己建立嘅活動。</li>
   <li><b>購買：</b>訂閱同購買由 Apple 處理。我哋只會收到 Apple 驗證過嘅購買狀態，唔會收到你嘅付款資料。</li>
   <li><b>你主動分享嘅內容：</b>例如你揀「匯出去 AI 反思」或者分享圖片，內容會交俾你揀嘅 app，受嗰個 app 嘅私隱政策約束。</li>
@@ -31,7 +31,7 @@
 <h2>手機權限</h2>
 <ul>
   <li><b>日曆／提醒事項：</b>用嚟喺你嘅空檔排任務，同埋（如你開啟）同步提醒事項。相關資料會按你選擇嘅日曆同提醒事項帳戶設定同步。</li>
-  <li><b>位置：</b>只用嚟攞天氣。</li>
+  <li><b>位置：</b>用嚟查詢天氣同附近地名。</li>
   <li><b>相片（只限加入）：</b>用嚟儲存你製作嘅鎖定畫面桌布。</li>
   <li><b>通知／鬧鐘：</b>用嚟喺你揀嘅時段提醒你。</li>
   <li><b>健康 App（可選，只讀）：</b>讀取今日步數、運動分鐘同昨晚睡眠，用嚟自動驗證「突破之路」任務。健康資料只喺手機處理，唔會上載、唔會用嚟賣廣告、唔會存入 iCloud，亦唔會寫入健康 App。</li>
@@ -57,7 +57,7 @@
 <p>PriorityFlow has no account, no ads and no analytics or tracking. Your tasks, journal, habits, birth details and reading notes are stored on your iPhone by default. You can choose the connections, exports and sharing options described below.</p>
 <h2>Data that leaves your device</h2>
 <ul>
-  <li><b>Weather (optional):</b> when the weather card is on, your approximate location (rounded to about 1 km) is sent to Open-Meteo (open-meteo.com) to fetch the forecast, without any identifier. You can turn it off in Settings.</li>
+  <li><b>Weather (optional):</b>With the weather card enabled and location access granted, the app sends coordinates rounded to two decimal places to Open-Meteo for a forecast. It also uses Apple geocoding to look up the local place name. Earlier versions may use the original device location for that lookup. Forecasts and place names are stored locally. The app normally reuses a same-day forecast for up to an hour. You can hide the weather card or revoke location access in iPhone Settings.</li>
   <li><b>Google Calendar (optional):</b> if you sign in with Google under Calendar connections, the titles and times of your planned blocks are written to your own Google Calendar with email/notification reminders, which Google sends; your Google events are also read to plan around them (processed on the device). Sign-in uses Google's own page; the app never sees your password and keeps only a revocable access token in the iPhone Keychain. Disconnect any time in the app or in your Google Account settings. Google's privacy policy applies to that data. The app only changes events it created.</li>
   <li><b>Purchases:</b> handled by Apple. We only receive the verified purchase status, never payment details.</li>
   <li><b>Things you choose to share:</b> for example exporting to an AI app or sharing an image; the receiving app's privacy policy applies.</li>
@@ -65,7 +65,7 @@
 <h2>Permissions</h2>
 <ul>
   <li><b>Calendars / Reminders:</b> to plan around your events and, if you turn it on, sync reminders. Calendar and reminder entries may sync according to your account settings.</li>
-  <li><b>Location:</b> only for weather.</li>
+  <li><b>Location:</b> for the forecast and local place name.</li>
   <li><b>Photos (add only):</b> to save the wallpapers you make.</li>
   <li><b>Notifications / Alarms:</b> to remind you at the times you choose.</li>
   <li><b>Apple Health (optional, read only):</b> today's steps, exercise minutes and last night's sleep, to verify Breakthrough quests automatically. Health data is processed on the device only: never uploaded, never used for advertising, never stored in iCloud, and nothing is written to Health.</li>
